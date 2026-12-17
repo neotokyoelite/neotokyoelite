@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:37:43.255Z",
+  "generatedAt": "2026-12-17T23:27:51.417Z",
   "rarityThreshold": 500,
   "collectionSlug": "neotokyo-citizens",
   "count": 9,
@@ -57,7 +57,7 @@
       "price": 15,
       "currency": "ETH",
       "openseaUrl": "https://opensea.io/assets/ethereum/0xB9951B43802dCF3ef5b14567cb17adF367ed1c0F/2912",
-      "rarityRank": 45,
+      "rarityRank": 46,
       "image": "https://neo-tokyo.nyc3.cdn.digitaloceanspaces.com/s1Citizen/pngs/2912.png"
     },
     {
