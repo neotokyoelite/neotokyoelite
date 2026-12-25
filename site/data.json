@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T05:18:46.586Z",
+  "generatedAt": "2026-12-25T13:23:10.129Z",
   "rarityThreshold": 500,
   "collectionSlug": "neotokyo-citizens",
-  "count": 8,
+  "count": 9,
   "citizens": [
     {
       "tokenId": "4019",
@@ -43,6 +43,14 @@
       "openseaUrl": "https://opensea.io/assets/ethereum/0xB9951B43802dCF3ef5b14567cb17adF367ed1c0F/1548",
       "rarityRank": 94,
       "image": "https://neo-tokyo.nyc3.cdn.digitaloceanspaces.com/s1Citizen/pngs/1548.png"
+    },
+    {
+      "tokenId": "1239",
+      "price": 3.7,
+      "currency": "ETH",
+      "openseaUrl": "https://opensea.io/assets/ethereum/0xB9951B43802dCF3ef5b14567cb17adF367ed1c0F/1239",
+      "rarityRank": 343,
+      "image": "https://neo-tokyo.nyc3.cdn.digitaloceanspaces.com/s1Citizen/pngs/1239.png"
     },
     {
       "tokenId": "1548",
